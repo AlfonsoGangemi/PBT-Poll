@@ -1,0 +1,41 @@
+# Dipendenze
+node_modules/
+.pnp
+.pnp.js
+
+# Build / output
+dist/
+dist-ssr/
+build/
+*.local
+
+# Cache strumenti
+.vite/
+.eslintcache
+coverage/
+*.tsbuildinfo
+
+# Variabili d'ambiente e segreti (dati sanitari: mai versionare chiavi)
+.env
+.env.*
+!.env.example
+
+# Supabase (locale)
+.branches
+.temp
+supabase/.temp/
+
+# Log
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
